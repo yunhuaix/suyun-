@@ -11,7 +11,7 @@
 [下载最新版](https://github.com/yunhuaix/suyun-/releases/latest) · [更新日志](https://github.com/yunhuaix/suyun-/releases) · [问题反馈](https://github.com/yunhuaix/suyun-/issues)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0aa66f?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.4.19-0aa66f?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.4.20-0aa66f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-5b8def?style=flat-square)
 
 </div>
@@ -35,7 +35,7 @@
 - **连接模式**：规则 / 全局模式，一键连接与断开，自动设置并恢复 Windows 系统代理
 - **TUN 模式**：默认关闭，按需开启；两个品牌使用不同网卡名
 - **网页加速**：独立页面，10 个分组 / 56 个项目，可按组开启 Steam、GitHub、Twitch 等范围
-- **自动更新**：软件内检查、下载、校验、安装；1.4.19 支持暂停与断点续传
+- **自动更新**：软件内检查、下载、校验、安装；可选择补丁包或完整包，自动覆盖并重启
 - **卸载清理**：只清理速云自己的数据、快捷方式、TUN 记录和用户数据，不碰其他 VPN
 
 ## 双品牌隔离
@@ -49,24 +49,26 @@
 
 ## 自动更新
 
-从 1.4.17 起支持软件内自动替换；1.4.19 进一步加入：
+从 1.4.17 起支持软件内自动替换；1.4.19 加入断点续传，1.4.20 修复安装链路：
 
+- 更新卡片可选择「补丁包 · 只替换程序文件」或「完整包 · 全量覆盖」，默认推荐补丁
 - 下载暂停 / 继续，断点续传；服务器不支持 Range 时自动重新下载
 - 多更新源并发读取，按版本号选最高，避免备用 CDN 缓存旧清单
 - 下载成功后清理旧版本 zip 与残留 `.part`
 - 完整包镜像替换，旧版本多余文件一并清理
 - 安装前备份，失败自动回滚，备份只保留最近一份
+- 更新助手改由 `wscript.exe` 启动 VBS，脚本以 UTF-8 BOM 写盘，启动后写 `install-start.json` 做握手；失败时保持软件运行并提示，不再「退出后没反应」
 
 <img src="https://aka.doubaocdn.com/s/P2VNHAhd8k" width="820" alt="下载暂停界面" />
 
 ## 下载
 
 - [最新版本](https://github.com/yunhuaix/suyun-/releases/latest)
-- 1.4.18 → 1.4.19：使用 `Suyun-v1.4.19-patch.zip`
-- 1.4.17 及更早 → 1.4.19：使用 `Suyun-v1.4.19-win64.zip`
+- 1.4.19 及更早 → 1.4.20：使用 `Suyun-v1.4.20-win64.zip`，退出速云后手动覆盖一次
+- 从 1.4.20 起：可在更新卡片里选择补丁包或完整包，自动覆盖并重启
 - 源码与完整更新日志见 Release 资产与发布说明
 
-> 1.4.16 及更早版本没有自动替换能力，首次升级需要手动安装一次；从 1.4.17 起可软件内自动更新。
+> 1.4.19 及更早版本的更新器存在缺陷（点击覆盖更新后会退出但不替换、不重启），应用内无法完成这次升级，必须先手动覆盖一次完整包；从 1.4.20 起恢复正常。
 
 ## 安全与隐私
 

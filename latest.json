@@ -1,27 +1,27 @@
 {
-  "version": "1.4.21",
+  "version": "1.4.22",
   "published_at": "2026-12-03",
-  "notes": "速云 1.4.21：下载改为空闲超时（60 秒没有数据才断），断网、超时不再删除已下载的 .part，换源可从断点续下；补丁安装只备份会被覆盖的文件，备份始终只留最近一份；卸载会清理 updates 目录；重新检查或重启后保留“已下载”状态，并与清单大小比对；退出清理开始后不会再被其它退出路径提前打断。1.4.20 可直接在更新卡片里选补丁升级。",
+  "notes": "速云 1.4.22：更新器加固——下载前后都校验版本，检查与下载之间清单被替换会直接提示重新检查；清单里没有可用安装包时给出明确报错；下载和解压前先估算磁盘空间，空间不足提前说明；补丁支持 _delete.txt 删除清单（可带 bin、node_modules），全新增补丁也能回滚；安装脚本放进独立随机目录并收紧权限，启动时清理残留脚本；install.log 超过 512KB 自动轮转。",
   "files": {
     "win64": {
-      "size": 240518375,
-      "sha256": "54236e770e50f124d053cf8205a35b3bd90c47a82353ed4b846728fa46cdaa27",
-      "url": "https://aka.doubaocdn.com/s/J3ghBHUX8N",
+      "size": 240522360,
+      "sha256": "9a198609ae33099052501a632ef54c12c80ca6dec2d8a2c6140a8de1f661e476",
+      "url": "https://aka.doubaocdn.com/s/YQuYKqIFUN",
       "urls": [
-        "https://aka.doubaocdn.com/s/J3ghBHUX8N",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.21/Suyun-v1.4.21-win64.zip"
+        "https://aka.doubaocdn.com/s/YQuYKqIFUN",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.22/Suyun-v1.4.22-win64.zip"
       ]
     },
     "patch": {
       "from": [
-        "1.4.20"
+        "1.4.21"
       ],
-      "size": 100467,
-      "sha256": "de29629c53b04400f26f080ef0a3cab734ca08275b93d2eef5adf2c3b8ec9e78",
-      "url": "https://aka.doubaocdn.com/s/Hxf0vt07SX",
+      "size": 105432,
+      "sha256": "8aa55195a317576feb716c973b6d4f0327a41bcf214dac9f0d0c9fb094bd54ec",
+      "url": "https://aka.doubaocdn.com/s/hEaUbm3128",
       "urls": [
-        "https://aka.doubaocdn.com/s/Hxf0vt07SX",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.21/Suyun-v1.4.21-patch.zip"
+        "https://aka.doubaocdn.com/s/hEaUbm3128",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.22/Suyun-v1.4.22-patch.zip"
       ]
     }
   }

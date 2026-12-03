@@ -1,27 +1,27 @@
 {
-  "version": "1.4.23",
+  "version": "1.4.24",
   "published_at": "2026-12-03",
-  "notes": "速云 1.4.23：完整包更新不再整份复制安装目录当备份（1.4.22 实测 496MB）。改成解压到安装盘同目录、旧目录整体改名作备份、新目录改名到安装路径，同盘改名瞬时完成，磁盘峰值从三份降到两份；成功后旧版本备份直接删除，失败仍自动回滚，改名被占用时自动退回复制备份方式。完整包解压改到 速云-stage-<时间戳>，失败不在系统临时目录留半截。重启会带回原有命令行参数（--proxy-server、--disable-gpu 等），--remote-debugging-port、--inspect 等调试参数不再带到正式启动。",
+  "notes": "速云 1.4.24：卸载更彻底——新增可选“卸载前备份配置”，勾选后把账号、订阅、设置和 brands 打包到桌面的 速云-配置备份-时间.zip（明文，注意保管）；卸载会清更新留下的 速云-stage-* / 速云-backup-*（安装目录旁，最高 496MB，只删能确认是 yiyuan-lite 的目录）、%TEMP%\\suyun-update-* 暂存、历史卸载记录与空的开始菜单目录；卸载报告会写出保留的 TUN 注册表与 hosts 备份路径。",
   "files": {
     "win64": {
-      "size": 240524924,
-      "sha256": "74bffc69c61d8852baf0b6e6f9dbd834e24996c8fe8d8169724d4f7efa06c776",
-      "url": "https://aka.doubaocdn.com/s/QorHzVBz3d",
+      "size": 240527535,
+      "sha256": "d9ecbf4efa3065a2e2979eabb111d4106ce637a0ceb03576ac8887e54d8a7aa7",
+      "url": "https://aka.doubaocdn.com/s/4VVPYGfjtp",
       "urls": [
-        "https://aka.doubaocdn.com/s/QorHzVBz3d",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.23/Suyun-v1.4.23-win64.zip"
+        "https://aka.doubaocdn.com/s/4VVPYGfjtp",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.24/Suyun-v1.4.24-win64.zip"
       ]
     },
     "patch": {
       "from": [
-        "1.4.22"
+        "1.4.23"
       ],
-      "size": 49390,
-      "sha256": "7be84d5d5520edfc14c8f1fec4fe3754a763f6e521ecaccf0b9191c9f8600b98",
-      "url": "https://aka.doubaocdn.com/s/Few2o2d1P0",
+      "size": 104620,
+      "sha256": "2d8e9d230aea25d9144f2d3cc59c6068514a220edd2f903da8265c96382e44d5",
+      "url": "https://aka.doubaocdn.com/s/u4WVApqLkU",
       "urls": [
-        "https://aka.doubaocdn.com/s/Few2o2d1P0",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.23/Suyun-v1.4.23-patch.zip"
+        "https://aka.doubaocdn.com/s/u4WVApqLkU",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.24/Suyun-v1.4.24-patch.zip"
       ]
     }
   }

@@ -1,25 +1,15 @@
 {
-  "version": "1.4.19",
+  "version": "1.4.20",
   "published_at": "2026-12-03",
-  "notes": "速云 1.4.19：更新下载支持暂停与断点续传；下载成功后自动清理旧版本 zip 和 .part；完整包改为镜像替换并保留最近一份备份，补丁安装成功后删除安装包。同时修复备用 CDN 缓存旧清单导致仍显示旧版本的问题。1.4.18 可用补丁，1.4.17 及更早请用完整包。",
+  "notes": "速云 1.4.20：更新卡片可自行选择「补丁包」或「完整包」；修复点击「覆盖更新并重启」后软件退出却不替换文件、不自动重启的问题（改用 VBS 启动更新助手，增加 install-start 启动握手，更新脚本改为带 BOM 的 UTF-8，失败时保持软件运行并提示）。注意：1.4.19 及更早版本请下载 1.4.20 完整包手动覆盖一次，旧版更新器本身有缺陷，无法在应用内完成这次升级。",
   "files": {
     "win64": {
-      "size": 240332040,
-      "sha256": "af2310c9d93200c82c9fb558bd6d28025e06f3e8138014a346c94fea5caaf990",
-      "url": "https://aka.doubaocdn.com/s/J4TYz1FKoN",
+      "size": 240513976,
+      "sha256": "6a3e65c30adc2147d6b0b0a0ab3973c9eed769fb15687b2f98722c015338c0d7",
+      "url": "https://aka.doubaocdn.com/s/buVV23V7yo",
       "urls": [
-        "https://aka.doubaocdn.com/s/J4TYz1FKoN",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.19/Suyun-v1.4.19-win64.zip"
-      ]
-    },
-    "patch": {
-      "from": ["1.4.18"],
-      "size": 92720,
-      "sha256": "1c7f40bba5a6a7645f83f2e14366269c238123bc59c8f91d0d66c181d14073b3",
-      "url": "https://aka.doubaocdn.com/s/skXrbaC3EW",
-      "urls": [
-        "https://aka.doubaocdn.com/s/skXrbaC3EW",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.19/Suyun-v1.4.19-patch.zip"
+        "https://aka.doubaocdn.com/s/buVV23V7yo",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.20/Suyun-v1.4.20-win64.zip"
       ]
     }
   }

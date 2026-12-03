@@ -1,0 +1,18 @@
+{
+  "version": "1.4.16",
+  "published_at": "2026-12-03",
+  "notes": "速云 1.4.16：设置页新增“软件更新”，可检查版本、查看说明、下载补丁或完整包，并进行大小与 SHA-256 校验。1.4.15 可用补丁升级，下载后手动替换。",
+  "files": {
+    "win64": {
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.16/Suyun-v1.4.16-win64.zip",
+      "sha256": "206bfd4f925a6090e86c3e0e833e8ee6824ef7af0a7a0bb736f197909e358a4a",
+      "size": 240500226
+    },
+    "patch": {
+      "from": ["1.4.15"],
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.16/Suyun-v1.4.16-patch.zip",
+      "sha256": "5342e507324c7e017807ad5234e16f03df2b666d714e5b1de3e71a91106d2bbf",
+      "size": 106718
+    }
+  }
+}

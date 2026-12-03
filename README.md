@@ -64,7 +64,7 @@
 - [最新版本](https://github.com/yunhuaix/suyun-/releases/latest)
 - 1.4.18 → 1.4.19：使用 `Suyun-v1.4.19-patch.zip`
 - 1.4.17 及更早 → 1.4.19：使用 `Suyun-v1.4.19-win64.zip`
-- 源码与完整更新日志见 Release 资产与 `CHANGELOG.md`
+- 源码与完整更新日志见 Release 资产与发布说明
 
 > 1.4.16 及更早版本没有自动替换能力，首次升级需要手动安装一次；从 1.4.17 起可软件内自动更新。
 

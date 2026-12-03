@@ -1,27 +1,27 @@
 {
-  "version": "1.4.22",
+  "version": "1.4.23",
   "published_at": "2026-12-03",
-  "notes": "速云 1.4.22：更新器加固——下载前后都校验版本，检查与下载之间清单被替换会直接提示重新检查；清单里没有可用安装包时给出明确报错；下载和解压前先估算磁盘空间，空间不足提前说明；补丁支持 _delete.txt 删除清单（可带 bin、node_modules），全新增补丁也能回滚；安装脚本放进独立随机目录并收紧权限，启动时清理残留脚本；install.log 超过 512KB 自动轮转。",
+  "notes": "速云 1.4.23：完整包更新不再整份复制安装目录当备份（1.4.22 实测 496MB）。改成解压到安装盘同目录、旧目录整体改名作备份、新目录改名到安装路径，同盘改名瞬时完成，磁盘峰值从三份降到两份；成功后旧版本备份直接删除，失败仍自动回滚，改名被占用时自动退回复制备份方式。完整包解压改到 速云-stage-<时间戳>，失败不在系统临时目录留半截。重启会带回原有命令行参数（--proxy-server、--disable-gpu 等），--remote-debugging-port、--inspect 等调试参数不再带到正式启动。",
   "files": {
     "win64": {
-      "size": 240522360,
-      "sha256": "9a198609ae33099052501a632ef54c12c80ca6dec2d8a2c6140a8de1f661e476",
-      "url": "https://aka.doubaocdn.com/s/YQuYKqIFUN",
+      "size": 240524924,
+      "sha256": "74bffc69c61d8852baf0b6e6f9dbd834e24996c8fe8d8169724d4f7efa06c776",
+      "url": "https://aka.doubaocdn.com/s/QorHzVBz3d",
       "urls": [
-        "https://aka.doubaocdn.com/s/YQuYKqIFUN",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.22/Suyun-v1.4.22-win64.zip"
+        "https://aka.doubaocdn.com/s/QorHzVBz3d",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.23/Suyun-v1.4.23-win64.zip"
       ]
     },
     "patch": {
       "from": [
-        "1.4.21"
+        "1.4.22"
       ],
-      "size": 105432,
-      "sha256": "8aa55195a317576feb716c973b6d4f0327a41bcf214dac9f0d0c9fb094bd54ec",
-      "url": "https://aka.doubaocdn.com/s/hEaUbm3128",
+      "size": 49390,
+      "sha256": "7be84d5d5520edfc14c8f1fec4fe3754a763f6e521ecaccf0b9191c9f8600b98",
+      "url": "https://aka.doubaocdn.com/s/Few2o2d1P0",
       "urls": [
-        "https://aka.doubaocdn.com/s/hEaUbm3128",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.22/Suyun-v1.4.22-patch.zip"
+        "https://aka.doubaocdn.com/s/Few2o2d1P0",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.23/Suyun-v1.4.23-patch.zip"
       ]
     }
   }

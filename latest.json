@@ -1,20 +1,28 @@
 {
-  "version": "1.4.17",
+  "version": "1.4.18",
   "published_at": "2026-12-03",
-  "notes": "速云 1.4.17：设置页下载完成后新增“立即重启并更新”，自动退出、备份并替换 resources/app，失败自动回滚并重启，不再要求手动解压覆盖。1.4.16 可用补丁升级；1.4.15 及更早版本请用完整包。",
+  "notes": "速云 1.4.18：修复国内网络访问 GitHub raw 被重置导致的“检查失败”。更新清单改为 jsDelivr 优先、fastly 与 GitHub raw 兜底；更新包支持备用 CDN 地址，GitHub 下载不通时自动切换。1.4.17 可用补丁，1.4.16 及更早请用完整包。",
   "files": {
     "win64": {
-      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.17/Suyun-v1.4.17-win64.zip",
-      "sha256": "887854da17e477442c762ad026f1bd803a969854432c3a26eba82270f3a25e3b",
-      "size": 239439376
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.18/Suyun-v1.4.18-win64.zip",
+      "urls": [
+        "https://aka.doubaocdn.com/s/zrozMTwbbr",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.18/Suyun-v1.4.18-win64.zip"
+      ],
+      "sha256": "602ae99f8ea67cc28bf7a72a94021dd673aa3449228a42d0eca00367985891ba",
+      "size": 239440915
     },
     "patch": {
       "from": [
-        "1.4.16"
+        "1.4.17"
       ],
-      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.17/Suyun-v1.4.17-patch.zip",
-      "sha256": "28bcd299a9612323ba3157a7f15753a18dfcb4d2ea4a24cdeca85c5be6bf8daa",
-      "size": 109622
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.18/Suyun-v1.4.18-patch.zip",
+      "urls": [
+        "https://aka.doubaocdn.com/s/3O7xj0A8MD",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.18/Suyun-v1.4.18-patch.zip"
+      ],
+      "sha256": "65267f441a97ac284fbac852b44adf4314af92a9fb0992e236578c43a6a90eb5",
+      "size": 36242
     }
   }
 }

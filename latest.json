@@ -1,28 +1,15 @@
 {
-  "version": "1.4.26",
+  "version": "1.4.27",
   "published_at": "2026-12-04",
-  "notes": "速云 1.4.26：稳定性修复——修复内核退出/错误回调引用未定义 child 导致主进程崩溃；修复网页加速 running:true、pid:0 时 hosts 自愈失效；补全 hosts 与配置原子写、卸载残留清理；修正 proxy-providers 的 use 引用与越界缓存路径；更新包 SHA 通过后 rename 失败不再 416；真实 miHoMo 七类配置与 30 次启停通过。",
+  "notes": "速云 1.4.27：软件图标换成“闪电环”——青蓝渐变闪电加两道环形弧线，提供 16 到 256 共 7 个尺寸，exe、窗口、任务栏和托盘统一。只换图标，不改下载、内核与更新逻辑；补丁改不到 exe 图标，本版只提供完整包，1.4.26 及更早请覆盖安装一次。",
   "files": {
     "win64": {
-      "size": 240549939,
-      "sha256": "119e095133c32560a6a39c56ca1acead87cac96f3db33c9357830f6051b9b171",
-      "url": "https://aka.doubaocdn.com/s/cmg94xLqKO",
+      "size": 241015086,
+      "sha256": "99d491ce93b7eac3ac1e3b0018c05b7348e66d39da5db5f872d01d6fff21fc5f",
+      "url": "https://aka.doubaocdn.com/s/FrgeUch093",
       "urls": [
-        "https://aka.doubaocdn.com/s/cmg94xLqKO",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.26/Suyun-v1.4.26-win64.zip"
-      ]
-    },
-    "patch": {
-      "from": [
-        "1.4.24",
-        "1.4.25"
-      ],
-      "size": 176624,
-      "sha256": "6f6cc07d0613ff0e3a8d428339381c3ecff64a46086f68643ecef763dde4a8e5",
-      "url": "https://aka.doubaocdn.com/s/EUhiauci4n",
-      "urls": [
-        "https://aka.doubaocdn.com/s/EUhiauci4n",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.26/Suyun-v1.4.26-patch.zip"
+        "https://aka.doubaocdn.com/s/FrgeUch093",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.27/Suyun-v1.4.27-win64.zip"
       ]
     }
   }

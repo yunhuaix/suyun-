@@ -1,38 +1,33 @@
 {
-  "version": "1.4.30",
+  "version": "1.5.0",
   "published_at": "2026-12-04",
-  "notes": "速云 1.4.30：首次正常启动会询问是否创建桌面快捷方式。选择创建后生成指向当前速云.exe 的快捷方式，提示只出现一次；桌面已有同名快捷方式时不再打扰。设置→关于可随时创建/更新。仅 Windows 打包版生效，开发/演示/截图/--hidden 不弹窗。不改账号、订阅、内核、代理、TUN、网页加速、更新和卸载逻辑。",
+  "notes": "速云 1.5.0：更新下载失败但 .part 未完成文件还在时，按钮显示“继续下载（断点续传）”，复用同版本、同类型断点；下载完成后仍做 SHA-256 校验。1.4.30 已满 10 次小更新，按版本规则进位到 1.5.0。",
   "files": {
     "win64": {
-      "size": 241052029,
-      "sha256": "810ddc2f1180409096d50c1a1e5c06707178a7f9ff88ae67d5dffd5702576220",
-      "url": "https://aka.doubaocdn.com/s/uz7Tlra7IE",
+      "size": 241053176,
+      "sha256": "679bfe3db4728abd4495c13744d05128e73729e00ce55d88f205eb5341a6e6da",
+      "url": "https://aka.doubaocdn.com/s/EdXOIBbLBB",
       "urls": [
-        "https://aka.doubaocdn.com/s/uz7Tlra7IE",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.30/Suyun-v1.4.30-win64.zip"
+        "https://aka.doubaocdn.com/s/EdXOIBbLBB",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.0/Suyun-v1.5.0-win64.zip"
       ]
     },
     "patch": {
       "from": [
-        "1.4.24",
-        "1.4.25",
-        "1.4.26",
-        "1.4.27",
-        "1.4.28",
-        "1.4.29"
+        "1.4.30"
       ],
-      "size": 727823,
-      "sha256": "333ce55f082ff70531d51fb0f1814f3210c2671836b8ac700156bf4e682c570c",
-      "url": "https://aka.doubaocdn.com/s/jndUT1Aedq",
+      "size": 728547,
+      "sha256": "5ff811931a659b9de73e5b0bdfd3c859f3c684be0b94beff57db56f1e1585961",
+      "url": "https://aka.doubaocdn.com/s/nMvowUR0L2",
       "urls": [
-        "https://aka.doubaocdn.com/s/jndUT1Aedq",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.30/Suyun-v1.4.30-patch.zip"
+        "https://aka.doubaocdn.com/s/nMvowUR0L2",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.0/Suyun-v1.5.0-patch.zip"
       ]
     },
     "source": {
-      "size": 743166,
-      "sha256": "9e0b8f520ef45e7141c342af7b879884a0533d71b622cac54b7d949b5df79004",
-      "url": "https://aka.doubaocdn.com/s/vI5bo7JV9v"
+      "size": 746372,
+      "sha256": "6ba2e5ae81e0fbfc9851972a5febf9fb8446e0fdfea38a2c4b7d6e57e2c2184a",
+      "url": "https://aka.doubaocdn.com/s/sM5Gwt81bg"
     }
   }
 }

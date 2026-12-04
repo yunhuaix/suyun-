@@ -4,11 +4,11 @@
   "notes": "速云 1.4.30：首次正常启动会询问是否创建桌面快捷方式。选择创建后生成指向当前速云.exe 的快捷方式，提示只出现一次；桌面已有同名快捷方式时不再打扰。设置→关于可随时创建/更新。仅 Windows 打包版生效，开发/演示/截图/--hidden 不弹窗。不改账号、订阅、内核、代理、TUN、网页加速、更新和卸载逻辑。",
   "files": {
     "win64": {
-      "size": 241054139,
-      "sha256": "15804ae756505149ad1de4054affb83223ed461d8c041ec9cde9e2e0cccd0527",
-      "url": "https://aka.doubaocdn.com/s/HbXjeFQzSM",
+      "size": 241052029,
+      "sha256": "810ddc2f1180409096d50c1a1e5c06707178a7f9ff88ae67d5dffd5702576220",
+      "url": "https://aka.doubaocdn.com/s/uz7Tlra7IE",
       "urls": [
-        "https://aka.doubaocdn.com/s/HbXjeFQzSM",
+        "https://aka.doubaocdn.com/s/uz7Tlra7IE",
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.30/Suyun-v1.4.30-win64.zip"
       ]
     },
@@ -23,16 +23,16 @@
       ],
       "size": 727823,
       "sha256": "333ce55f082ff70531d51fb0f1814f3210c2671836b8ac700156bf4e682c570c",
-      "url": "https://aka.doubaocdn.com/s/prBbw40xoj",
+      "url": "https://aka.doubaocdn.com/s/jndUT1Aedq",
       "urls": [
-        "https://aka.doubaocdn.com/s/prBbw40xoj",
+        "https://aka.doubaocdn.com/s/jndUT1Aedq",
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.30/Suyun-v1.4.30-patch.zip"
       ]
     },
     "source": {
       "size": 743166,
       "sha256": "9e0b8f520ef45e7141c342af7b879884a0533d71b622cac54b7d949b5df79004",
-      "url": "https://aka.doubaocdn.com/s/eSvNu9ptiz"
+      "url": "https://aka.doubaocdn.com/s/vI5bo7JV9v"
     }
   }
 }

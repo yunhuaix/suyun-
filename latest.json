@@ -1,15 +1,15 @@
 {
-  "version": "1.4.27",
+  "version": "1.4.28",
   "published_at": "2026-12-04",
-  "notes": "速云 1.4.27：软件图标换成“闪电环”——青蓝渐变闪电加两道环形弧线，提供 16 到 256 共 7 个尺寸，exe、窗口、任务栏和托盘统一。只换图标，不改下载、内核与更新逻辑；补丁改不到 exe 图标，本版只提供完整包，1.4.26 及更早请覆盖安装一次。",
+  "notes": "速云 1.4.28：图标配色调整为“深海薄荷”——深蓝光环与勾边、薄荷绿闪电主体，比 1.4.27 的青蓝渐变更贴近云品牌主色；仍是 16 到 256 共 7 个尺寸，exe、窗口、任务栏、托盘统一。只改配色，不改下载、内核与更新逻辑；补丁改不到 exe 图标，本版只提供完整包，1.4.27 及更早请覆盖安装一次。",
   "files": {
     "win64": {
-      "size": 241015086,
-      "sha256": "99d491ce93b7eac3ac1e3b0018c05b7348e66d39da5db5f872d01d6fff21fc5f",
-      "url": "https://aka.doubaocdn.com/s/FrgeUch093",
+      "size": 241041783,
+      "sha256": "86766c5f4ab0a041cea9a7fea29f8994b5972e4c8a8b8272343b216801fd292e",
+      "url": "https://aka.doubaocdn.com/s/lHUBTiuV1s",
       "urls": [
-        "https://aka.doubaocdn.com/s/FrgeUch093",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.27/Suyun-v1.4.27-win64.zip"
+        "https://aka.doubaocdn.com/s/lHUBTiuV1s",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.28/Suyun-v1.4.28-win64.zip"
       ]
     }
   }

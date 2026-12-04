@@ -1,4 +1,4 @@
-# 速云 · 双品牌（1.4.24）
+# 速云 · 双品牌（1.4.26）
 
 基于云速 1.3.0（作者 yunhuai，MIT 许可）改造的 Windows x64 桌面客户端。软件名为 **速云**，同一个 App 内提供两个互相独立的品牌空间：
 
@@ -24,9 +24,41 @@
 - 启动时自动回到上次使用的品牌。
 - 数据目录仍使用 `%APPDATA%\云速`，这是为兼容 1.4.1 及更早版本；正常账号会保留，但旧版若把速的令牌/订阅写进云目录，1.4.4 会清理这些串品牌凭证并要求云重新登录或重新粘贴订阅。
 
+## 1.4.26 稳定性修复
+
+这一版把稳定性测试发现的内核生命周期、hosts 自愈和更新落盘边界补齐：
+
+- 修复内核 `error` / `exit` 回调引用未定义 `child` 的问题；内核退出或崩溃时不再抛 `ReferenceError`，旧进程的延迟事件也不会清掉刚启动的新内核。
+- 网页加速状态文件出现 `running:true` 但 `pid:0` 时也会清理 hosts，避免异常退出后开机断网；hosts 原始备份、加速配置改为原子写。
+- `proxy-providers` 只通过 `use` 引用，过滤缺失 provider；provider 缓存路径含 `..`、盘符或绝对路径时不再透传，避免写出数据目录。
+- 原子写失败会清理临时 `.tmp`，回退成功不再留下 `.bak`；卸载脚本同步清理这些随机残留。
+- 更新包 SHA-256 已通过但改名被占用时，不再拿完整 `.part` 的长度发 Range 导致 416。
+- 流量 WebSocket 旧连接的 `close` 事件不再误清新连接；`stop()` 统一返回状态。
+- 稳定性测试覆盖 31 项；真实 miHoMo `v1.19.34` 接受 7 类配置，并通过 10 次常规 + 20 次快速启停。
+
+限制：Windows 实机的 UAC、DPAPI、TUN 重名网卡、hosts 系统 ACL、`sysproxy` 真实输出和完整覆盖更新链仍需端到端验证。
+
+## 1.4.25 自检修复
+
+这一版不是新功能，主要是把 1.4.24 的卸载/更新边界补完整：
+
+- 卸载现在会删除根目录的 `auth.dat` 和 `secrets.dat`；之前只清 `brands` 和订阅缓存，加密登录令牌、加密订阅地址会留在 `%APPDATA%\云速`。勾选配置备份时会一并打包，恢复后仍由系统 `safeStorage` 解密。
+- 备份失败即停止：压缩包未生成、为空或桌面不可写时，helper 写 `failed` 并保留程序和数据，不再继续删除；备份文件名精确到秒，同名自动追加序号。
+- 系统代理只在当前端口仍属于速云时恢复；当前已关闭、被其他 VPN 接管或状态无法确认时不覆盖用户设置，备份复制到 `%TEMP%\speedcloud-proxy-backups`。
+- 正常断开/退出同样先检查当前端口；用户已手动关闭代理或被其他 VPN 接管时，不再拿旧备份覆盖，`proxy_backup.json` 原地保留。
+- hosts 的 `END` 标记缺失时不再从 `BEGIN` 截断到文件末尾；不再对块外空行做归一化。
+- 卸载提权脚本改为 SHA-256 校验后内存执行；TUN 管理员重启和品牌切换 helper 改为 `-EncodedCommand`，不再直接从可写临时目录 `-File` 提权。
+- 更新检查只接受 `from` 包含当前版本的补丁；旧补丁不再因为还留在 `updates` 目录而被误装。下载超过清单大小 1MB 以上会终止；完整包先校验包内 `name=yiyuan-lite` 再替换目录。
+- 完整包备份清理只删能确认属于 `yiyuan-lite` 的目录；API 响应限制 24MB；`settings.json`、`auth.dat`、`secrets.dat` 改为先写临时文件再替换。
+- 卸载失败或只清了一部分时，即使主程序已退出也会弹窗说明；空注册表壳（无子键、无值）删除，有内容的同名键保留；退出登录删除凭据失败时用空内容覆盖。
+- 更新安装改为“新版本进程存活才删回滚材料”：补丁备份目录一建立就记录回滚路径，`_delete.txt` 不再被复制进 `resources\app`，启动失败自动回滚；成功后才删除更新包和旧备份。暂停下载、暂停文件已满、清单 BOM/URL 凭据/空 `urls`、IPv6 本地地址识别也一并补齐。
+
+- 备份失败会删除刚生成的半截 zip，并先清理临时脚本再弹窗；TUN 管理员重启会按进程路径校验旧实例，`ready/status` 握手文件用完即删，启动时清理超过 10 分钟的 `yiyuan-restart-*` 残留；异常退出额外兜底恢复系统代理。
+限制：本次仍以源码审计、PowerShell 语法解析和 Node 侧测试为主，没有 Windows 实机，UAC 真实弹窗、DPAPI 恢复、TUN 网卡重名后缀和覆盖更新链仍需在备用机做一次端到端验证。
+
 ## 1.4.24 卸载更彻底
 
-- 卸载新增可选“配置备份”：勾选后把账号、订阅、设置和 `brands` 打包到桌面的 `速云-配置备份-<时间>.zip`，不打包日志和缓存；zip 为明文，请自行保管。
+- 卸载新增可选“配置备份”：勾选后把账号、订阅、设置和 `brands` 打包到桌面的 `速云-配置备份-<时间>.zip`，不打包日志和缓存；zip 内文件原样保存（`auth.dat` / `secrets.dat` 为系统加密数据），请自行保管。
 - 卸载清理完整包更新留下的 `速云-stage-*`、`速云-backup-*`（安装目录旁，最高 496MB）：只删 `package.json` 中 `name=yiyuan-lite` 的目录，同名其他软件目录保留。
 - 卸载清理 `%TEMP%\suyun-update-*`、历史 `yiyuan-uninstall-*` 文件，以及空的“速云/云速/一元轻客户端”开始菜单目录。
 - 卸载记录会写出保留的 TUN 注册表备份与 hosts 原始副本路径，便于人工还原。
@@ -77,7 +109,7 @@
 - 如果下载源不支持 Range，会自动从头下载；续传和完整下载最后都会按完整文件校验 SHA-256。
 - 下载成功后自动清理 `%APPDATA%\云速\updates` 内旧版本的 `Suyun-v*-patch.zip` / `Suyun-v*-win64.zip` 和残留 `.part`，只保留当前更新包。
 - 补丁安装成功后由更新助手删除安装包；完整包安装改为 robocopy 镜像替换，清掉旧版本多出来的文件。
-- 备份仍只保留最近一份，更新失败会自动回滚；正常更新后保留这一份用于回滚，不会无限累积。
+- 1.4.25 起改为确认新版本启动成功后才删除更新包和旧备份；启动失败会自动回滚并保留回滚材料。
 - 版本号更新到 1.4.19；1.4.18 用户可用补丁，1.4.17 及更早仍使用完整包。
 
 ## 1.4.18 更新源连接修复
@@ -193,14 +225,14 @@ resources/app/
 
 ```bash
 npm install
-npx electron@31.7.7 .            # 本地运行
-npx electron@31.7.7 . --demo     # 演示数据
-npx electron@31.7.7 . --demo --demo-brand=maomao --demo-screen=login
+npx electron@45.6.0 .            # 本地运行
+npx electron@45.6.0 . --demo     # 演示数据
+npx electron@45.6.0 . --demo --demo-brand=maomao --demo-screen=login
 ```
 
 演示模式支持 `--demo-brand=yunsu|maomao`、`--demo-screen=login|main|settings|nodes|changelog`、`--screenshot=绝对路径`。
 
-打包 Windows x64 的简单做法：以成品包内的 Electron 运行库为基准，复制整个 `速云-win32-x64`，把本目录放到 `resources/app`（删除 `resources/app.asar`），再改 exe / 文件夹名称即可。没有自动更新，也没有代码签名。
+打包 Windows x64 的简单做法：以成品包内的 Electron 运行库为基准，复制整个 `速云-win32-x64`，把本目录放到 `resources/app`（删除 `resources/app.asar`），再改 exe / 文件夹名称即可。更新器走 `latest.json`，但程序与安装包均无代码签名。
 
 ## 限制
 
@@ -209,7 +241,7 @@ npx electron@31.7.7 . --demo --demo-brand=maomao --demo-screen=login
 - 系统代理模式不需要管理员权限；极少数不读取系统代理的程序可能不走代理。
 - TUN 模式可能与其他 VPN / 加速器冲突；两个品牌不要同时开 TUN。
 - 云品牌账号登录依赖 `maomao.cloud` 的公开 V2Board 接口；接口变更、账号风控或额外验证时，请改用订阅链接导入。客户端不提供节点。
-- 没有自动更新；速面板接口变化时需要更新代码。
+- 已内置 `latest.json` 检查/下载/覆盖更新，但程序与安装包没有代码签名；速面板接口变化时需要更新代码。
 
 ## 第三方
 
@@ -218,5 +250,5 @@ npx electron@31.7.7 . --demo --demo-brand=maomao --demo-screen=login
 - Electron：MIT
 - js-yaml、ws：MIT
 - geo 数据：MetaCubeX/meta-rules-dat
-- sysproxy：本程序自带，源码随项目提供
+- sysproxy：本程序自带 `sysproxy.exe`，运行时按 `bin/binaries.sha256` 校验
 - Wintun：https://www.wintun.net/

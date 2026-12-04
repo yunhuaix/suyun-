@@ -1,27 +1,28 @@
 {
-  "version": "1.4.25",
+  "version": "1.4.26",
   "published_at": "2026-12-04",
-  "notes": "速云 1.4.25：卸载与更新安全加固——补清根目录 auth.dat/secrets.dat，备份失败立即停止删除并弹窗，系统代理只在仍指向速云端口时恢复，hosts END 缺失不再截断，补丁/完整包安装增加路径与产品校验、二次 SHA-256 和启动存活检查；TUN 重启校验旧进程路径并清理握手临时文件。",
+  "notes": "速云 1.4.26：稳定性修复——修复内核退出/错误回调引用未定义 child 导致主进程崩溃；修复网页加速 running:true、pid:0 时 hosts 自愈失效；补全 hosts 与配置原子写、卸载残留清理；修正 proxy-providers 的 use 引用与越界缓存路径；更新包 SHA 通过后 rename 失败不再 416；真实 miHoMo 七类配置与 30 次启停通过。",
   "files": {
     "win64": {
-      "size": 240542871,
-      "sha256": "f33e395dd6f0d5c0ca8381b0855a0e3c47cd09655f92a0d9125675a46b50dfe1",
-      "url": "https://aka.doubaocdn.com/s/pAjVWf0Vrf",
+      "size": 240549939,
+      "sha256": "119e095133c32560a6a39c56ca1acead87cac96f3db33c9357830f6051b9b171",
+      "url": "https://aka.doubaocdn.com/s/cmg94xLqKO",
       "urls": [
-        "https://aka.doubaocdn.com/s/pAjVWf0Vrf",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.25/Suyun-v1.4.25-win64.zip"
+        "https://aka.doubaocdn.com/s/cmg94xLqKO",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.26/Suyun-v1.4.26-win64.zip"
       ]
     },
     "patch": {
       "from": [
-        "1.4.24"
+        "1.4.24",
+        "1.4.25"
       ],
-      "size": 157763,
-      "sha256": "3b884f0df7a4b9da75fc97d8b8c931c84398b9c7fb21dc0c3911bd6aee6e8888",
-      "url": "https://aka.doubaocdn.com/s/h7jZb4tpsq",
+      "size": 176624,
+      "sha256": "6f6cc07d0613ff0e3a8d428339381c3ecff64a46086f68643ecef763dde4a8e5",
+      "url": "https://aka.doubaocdn.com/s/EUhiauci4n",
       "urls": [
-        "https://aka.doubaocdn.com/s/h7jZb4tpsq",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.25/Suyun-v1.4.25-patch.zip"
+        "https://aka.doubaocdn.com/s/EUhiauci4n",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.26/Suyun-v1.4.26-patch.zip"
       ]
     }
   }

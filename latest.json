@@ -10,8 +10,8 @@
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
         "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip"
       ],
-      "size": 241046572,
-      "sha256": "27aeebb3409032f186fc0d91c0f3f682f31017c5078e13e4d91e60e7288d7743"
+      "size": 241046370,
+      "sha256": "ace3360e7cd9068e41de499cc3d28e0e8a9bf04819a517f517b5f25d43a15fa6"
     },
     "patch": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-patch.zip",
@@ -23,12 +23,12 @@
       "from": [
         "1.5.1"
       ],
-      "size": 721600,
-      "sha256": "0d18c462b65196b756a10dd3ad04d258a18825a17f64ffb7b38710a871db0f77"
+      "size": 721398,
+      "sha256": "02681a9408943377dc0c51da230ad3a72652b0f7523d48e588401d0b54014b2d"
     },
     "source": {
-      "size": 743245,
-      "sha256": "3b8d96f0df51cf36f12b542277ee6cf3a184c82455ffe8ab57d573f656edbf87",
+      "size": 743043,
+      "sha256": "b0ee6b738bc051d0818c346dd58e44bd8ee51185ac3a09e73cc4afc4763eb2fa",
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-source.zip"
     }
   }

@@ -1,0 +1,16 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "publishedAt": "2026-12-05",
+  "minSdk": 26,
+  "downloadUrl": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-android-v1.4.0/Suyun-Android-1.4.0-arm64.apk",
+  "pageUrl": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-android-v1.4.0",
+  "sha256": "9e3e5f63a8986871ecaabe424a0fd963d54677c0ee020a75dc0f4289b954f32f",
+  "size": 47198798,
+  "notes": [
+    "设置页新增检查更新，发现新版本可打开下载页。",
+    "设置页新增分享日志，自动隐藏账号、Token、订阅链接等敏感信息。",
+    "更新记录只保留 Android 端，设置页不再显示原始 API 地址。",
+    "连接、订阅和 TUN 逻辑保持 1.3.0 的行为。"
+  ]
+}

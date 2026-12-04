@@ -1,15 +1,15 @@
 {
-  "version": "1.4.29",
+  "version": "1.4.30",
   "published_at": "2026-12-04",
-  "notes": "速云 1.4.29：卸载安全审计修复。数据目录增加 suyun-data.json 归属标记，只清带 com.suyun.desktop 标记的目录；TUN 改为记录 ID + 严格名称 + Wintun 三重确认；根证书删除前校验 Subject；系统代理只认精确 mixed-port；配置备份前置到所有破坏动作之前；标准用户通过 HKEY_USERS 清理原用户注册表并覆盖公共快捷方式；bin/locales 不再整目录递归删除，隐藏 exe 枚举失败即中止。",
+  "notes": "速云 1.4.30：首次正常启动会询问是否创建桌面快捷方式。选择创建后生成指向当前速云.exe 的快捷方式，提示只出现一次；桌面已有同名快捷方式时不再打扰。设置→关于可随时创建/更新。仅 Windows 打包版生效，开发/演示/截图/--hidden 不弹窗。不改账号、订阅、内核、代理、TUN、网页加速、更新和卸载逻辑。",
   "files": {
     "win64": {
-      "size": 241048299,
-      "sha256": "8d8a9feede6c9a8dfaee1b8dcfa3d73310db42d9f722d84c4088f5fbcb8207e7",
-      "url": "https://aka.doubaocdn.com/s/VEaHTLUrUq",
+      "size": 241054139,
+      "sha256": "15804ae756505149ad1de4054affb83223ed461d8c041ec9cde9e2e0cccd0527",
+      "url": "https://aka.doubaocdn.com/s/HbXjeFQzSM",
       "urls": [
-        "https://aka.doubaocdn.com/s/VEaHTLUrUq",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.29/Suyun-v1.4.29-win64.zip"
+        "https://aka.doubaocdn.com/s/HbXjeFQzSM",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.30/Suyun-v1.4.30-win64.zip"
       ]
     },
     "patch": {
@@ -18,20 +18,21 @@
         "1.4.25",
         "1.4.26",
         "1.4.27",
-        "1.4.28"
+        "1.4.28",
+        "1.4.29"
       ],
-      "size": 721805,
-      "sha256": "ac0858dae1b57206df5feefd9937081e35b2d06a3393771bce5495f51a397e16",
-      "url": "https://aka.doubaocdn.com/s/bBakctFifJ",
+      "size": 727823,
+      "sha256": "333ce55f082ff70531d51fb0f1814f3210c2671836b8ac700156bf4e682c570c",
+      "url": "https://aka.doubaocdn.com/s/prBbw40xoj",
       "urls": [
-        "https://aka.doubaocdn.com/s/bBakctFifJ",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.29/Suyun-v1.4.29-patch.zip"
+        "https://aka.doubaocdn.com/s/prBbw40xoj",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.30/Suyun-v1.4.30-patch.zip"
       ]
     },
     "source": {
-      "size": 735905,
-      "sha256": "a583d1c16e523817583d915525eb50a0fa627cc4f8f1ae11df8e235c0e03e2f8",
-      "url": "https://aka.doubaocdn.com/s/oQkV4tLCNZ"
+      "size": 743166,
+      "sha256": "9e0b8f520ef45e7141c342af7b879884a0533d71b622cac54b7d949b5df79004",
+      "url": "https://aka.doubaocdn.com/s/eSvNu9ptiz"
     }
   }
 }

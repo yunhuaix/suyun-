@@ -1,7 +1,7 @@
 {
   "version": "1.5.8",
   "published_at": "2026-12-05",
-  "notes": "速云 1.5.8：修复网页加速首次开启时连续弹两次网络权限。端口探测改为只检查 127.0.0.1，不再弹速云本体；网页加速组件启动前自动添加仅限专用/域网络的入站规则，家庭/公司网络不再弹 Watt Toolkit。公用网络仍保留提示，避免把 80/443 暴露到公共网络。连接、订阅、日志导出和安装器行为不变。",
+  "notes": "速云 1.5.8：修复网页加速首次开启时连续弹两次网络权限。端口探测改为只检查 127.0.0.1，不再弹速云本体；网页加速组件启动前自动添加仅限专用/域网络的入站规则，并显式拦截公用网络，家庭/公司网络不再弹 Watt Toolkit，公用网络也不会暴露 80/443。连接、订阅、日志导出和安装器行为不变。",
   "files": {
     "win64": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
@@ -10,8 +10,8 @@
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
         "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip"
       ],
-      "size": 240004841,
-      "sha256": "6bc60285db0e8d60f96e637b1bb14709c00a3e6e7e5fe791c052169beabe5b1e"
+      "size": 240005644,
+      "sha256": "4571e8c7519452b1ff3f3d8d9d4e566f2807045a146884b04319f8c9da7c84ce"
     },
     "patch": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
@@ -26,16 +26,16 @@
         "1.5.6",
         "1.5.7"
       ],
-      "size": 1084013,
-      "sha256": "36efafe3119ebfe3558b032331e3525de5acfb91d94706c71de29a6e0636382b"
+      "size": 1084646,
+      "sha256": "a65b692c31008d1f213bcffd2f23d041bd147c73a180e0164c7dc2c689042bf8"
     },
     "source": {
-      "size": 776239,
-      "sha256": "fc58b35dd81d6a9a4f8d81a60fa200df1edc416c4fa38a6757becf6aec165809",
+      "size": 776575,
+      "sha256": "56bbf3f592bef652944e73974b87d7da30ccebb7567c9ddb7513024ff3e86aad",
       "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-source.zip"
     }
   },
   "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.8",
   "key_id": "suyun-2026-12",
-  "signature": "pxCewQ2fMwoQiKRQEpkvW3QeV8LLpGIIVv3bZ9rrjo3gvkvr8wZgAkhvcxZxgcvjW33KwjrE0qw0kk8ER5uSAA=="
+  "signature": "gkxbv+2E0yH05zPH+jmhFY2txZ7HC4kwsgNhSMVox5sfhntuopmsdVfDBmPTDJl6VLQUylhWKyDV13RZBAg2DQ=="
 }

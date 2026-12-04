@@ -1,7 +1,7 @@
 {
   "version": "1.5.2",
   "published_at": "2026-12-04",
-  "notes": "速云 1.5.2：按卸载模块审核报告修复。TUN 网卡改为“启动前后差集”认领，卸载只删登记过的实例 ID；根证书改为 HKLM 管理员登记唯一授权，state.json 只作候选；程序目录改名也能卸载；UAC 被拒时回退清理用户级数据并说明未处理项；旧产品名（云速.exe/一元轻客户端.exe）的启动项、App Paths、快捷方式可清掉；删除失败不再谎报成功；hosts 改为原子写；卸载记录改存 %APPDATA%\\速云-卸载记录 并自动保留最近 10 份。",
+  "notes": "速云 1.5.2：这一版只修卸载。卸载时只清理速云自己创建的 TUN 网卡和根证书，不再误删其他 VPN；安装文件夹改名也能卸载；拒绝管理员授权时会先清理账号、设置等用户数据，并说明哪些项目需要管理员；删不掉的项目会如实列出，不再显示“已移除”。连接、订阅、更新和网页加速不变。",
   "files": {
     "win64": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
@@ -10,8 +10,8 @@
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
         "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip"
       ],
-      "size": 241067973,
-      "sha256": "b37d40998a7b456f8ad741d07078e975dc54d17517543adae28efef33b9c85fc"
+      "size": 241066654,
+      "sha256": "ef186d4407f878c4833188a88996651eaa5bd31f7d71b579375a24cc76ed5810"
     },
     "patch": {
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-patch.zip",
@@ -23,12 +23,12 @@
       "from": [
         "1.5.1"
       ],
-      "size": 743001,
-      "sha256": "c2210fec81d03b1689d435da65fa1141fee4543e71f8fac287e8e12eaba54cd0"
+      "size": 741682,
+      "sha256": "9090c414695cd0136b172b9ea52d7b76934cd2024d0080b19f8c8c582ba1705c"
     },
     "source": {
-      "size": 764646,
-      "sha256": "18b6d3322c1f9ba38798492bb413a19ee0a25b8da4f034c0ede7babc5c5cb055",
+      "size": 763327,
+      "sha256": "cadb82935a93dafb4e1dafb9c762ab5d0a10c606446e2c9923a90e85b7e5d5ab",
       "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-source.zip"
     }
   }

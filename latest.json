@@ -4,17 +4,17 @@
   "notes": "速云 1.5.2：这一版只修卸载。卸载时只清理速云自己创建的 TUN 网卡和根证书，不再误删其他 VPN；安装文件夹改名也能卸载；拒绝管理员授权时会先清理账号、设置等用户数据，并说明哪些项目需要管理员；删不掉的项目会如实列出，不再显示“已移除”。连接、订阅、更新和网页加速不变。",
   "files": {
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
       "urls": [
         "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip",
         "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-win64.zip"
       ],
-      "size": 241046370,
-      "sha256": "ace3360e7cd9068e41de499cc3d28e0e8a9bf04819a517f517b5f25d43a15fa6"
+      "size": 241041566,
+      "sha256": "ea7572a2f288a1644d398a95059ea23dc44b44aae0255f5a7461524c5caf532f"
     },
     "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-patch.zip",
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-patch.zip",
       "urls": [
         "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-patch.zip",
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-patch.zip",
@@ -23,13 +23,14 @@
       "from": [
         "1.5.1"
       ],
-      "size": 721398,
-      "sha256": "02681a9408943377dc0c51da230ad3a72652b0f7523d48e588401d0b54014b2d"
+      "size": 716594,
+      "sha256": "8865b0cb505bfc925032b52e468f1caf3fd90c08faa4ff9a852baa969b7d6ecb"
     },
     "source": {
-      "size": 743043,
-      "sha256": "b0ee6b738bc051d0818c346dd58e44bd8ee51185ac3a09e73cc4afc4763eb2fa",
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-source.zip"
+      "size": 738239,
+      "sha256": "71b4f22bf4bab14cfb85c306beb836c96ac2c206f8ca7b088b3fa73175a626fe",
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.2/Suyun-v1.5.2-source.zip"
     }
-  }
+  },
+  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.2"
 }

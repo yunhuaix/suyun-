@@ -1,16 +1,37 @@
 {
-  "version": "1.4.28",
+  "version": "1.4.29",
   "published_at": "2026-12-04",
-  "notes": "速云 1.4.28：图标配色调整为“深海薄荷”——深蓝光环与勾边、薄荷绿闪电主体，比 1.4.27 的青蓝渐变更贴近云品牌主色；仍是 16 到 256 共 7 个尺寸，exe、窗口、任务栏、托盘统一。只改配色，不改下载、内核与更新逻辑；补丁改不到 exe 图标，本版只提供完整包，1.4.27 及更早请覆盖安装一次。",
+  "notes": "速云 1.4.29：卸载安全审计修复。数据目录增加 suyun-data.json 归属标记，只清带 com.suyun.desktop 标记的目录；TUN 改为记录 ID + 严格名称 + Wintun 三重确认；根证书删除前校验 Subject；系统代理只认精确 mixed-port；配置备份前置到所有破坏动作之前；标准用户通过 HKEY_USERS 清理原用户注册表并覆盖公共快捷方式；bin/locales 不再整目录递归删除，隐藏 exe 枚举失败即中止。",
   "files": {
     "win64": {
-      "size": 241041783,
-      "sha256": "86766c5f4ab0a041cea9a7fea29f8994b5972e4c8a8b8272343b216801fd292e",
-      "url": "https://aka.doubaocdn.com/s/lHUBTiuV1s",
+      "size": 241048299,
+      "sha256": "8d8a9feede6c9a8dfaee1b8dcfa3d73310db42d9f722d84c4088f5fbcb8207e7",
+      "url": "https://aka.doubaocdn.com/s/VEaHTLUrUq",
       "urls": [
-        "https://aka.doubaocdn.com/s/lHUBTiuV1s",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.28/Suyun-v1.4.28-win64.zip"
+        "https://aka.doubaocdn.com/s/VEaHTLUrUq",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.29/Suyun-v1.4.29-win64.zip"
       ]
+    },
+    "patch": {
+      "from": [
+        "1.4.24",
+        "1.4.25",
+        "1.4.26",
+        "1.4.27",
+        "1.4.28"
+      ],
+      "size": 721805,
+      "sha256": "ac0858dae1b57206df5feefd9937081e35b2d06a3393771bce5495f51a397e16",
+      "url": "https://aka.doubaocdn.com/s/bBakctFifJ",
+      "urls": [
+        "https://aka.doubaocdn.com/s/bBakctFifJ",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.4.29/Suyun-v1.4.29-patch.zip"
+      ]
+    },
+    "source": {
+      "size": 735905,
+      "sha256": "a583d1c16e523817583d915525eb50a0fa627cc4f8f1ae11df8e235c0e03e2f8",
+      "url": "https://aka.doubaocdn.com/s/oQkV4tLCNZ"
     }
   }
 }

@@ -1,40 +1,41 @@
 {
-  "version": "1.5.7",
+  "version": "1.5.8",
   "published_at": "2026-12-05",
-  "notes": "速云 1.5.7：更新清单加入 Ed25519 数字签名，下载地址、文件 SHA-256、补丁适用版本被改动时会拒绝更新；所有界面 IPC 只接受主窗口主页面调用，错误信息先脱敏再显示。日志导出、安装器、连接和订阅逻辑保持 1.5.6 的行为。",
+  "notes": "速云 1.5.8：修复网页加速首次开启时连续弹两次网络权限。端口探测改为只检查 127.0.0.1，不再弹速云本体；网页加速组件启动前自动添加仅限专用/域网络的入站规则，家庭/公司网络不再弹 Watt Toolkit。公用网络仍保留提示，避免把 80/443 暴露到公共网络。连接、订阅、日志导出和安装器行为不变。",
   "files": {
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-win64.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
       "urls": [
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-win64.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-win64.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-win64.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip"
       ],
-      "size": 241069102,
-      "sha256": "58aed49bf988b06f287441d09302bd306cdf5bead6f0927b11cb8f1cadd607ba"
+      "size": 240004841,
+      "sha256": "6bc60285db0e8d60f96e637b1bb14709c00a3e6e7e5fe791c052169beabe5b1e"
     },
     "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-patch.zip",
+      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
       "urls": [
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-patch.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-patch.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-patch.zip"
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip"
       ],
       "from": [
         "1.5.4",
         "1.5.5",
-        "1.5.6"
+        "1.5.6",
+        "1.5.7"
       ],
-      "size": 729223,
-      "sha256": "a5d48487cf1dd911a3ebbd71c77512936145c5a22f3692f6c6cd63bde3ec1836"
+      "size": 1084013,
+      "sha256": "36efafe3119ebfe3558b032331e3525de5acfb91d94706c71de29a6e0636382b"
     },
     "source": {
-      "size": 771949,
-      "sha256": "b9f4044b6cda9aeaa09dc7767e96fd263b29287b25be5c1b53f0ebb3a172fdb5",
-      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.7/Suyun-v1.5.7-source.zip"
+      "size": 775832,
+      "sha256": "82164b3fb2c3c68f2a7b1e5bb6bef6e14c98b8c9dbfec3ddc29e4d9eae698b2b",
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-source.zip"
     }
   },
-  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.7",
+  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.8",
   "key_id": "suyun-2026-12",
-  "signature": "gTHpBSgLjUGInu5FcOfkXqmB8soiaqU23ST52BGZAHU0AbJMXI3G8c62HV43I7pov0EESw/qRniqdyjfGt/RAg=="
+  "signature": "tpzndYmxJFpQxDlQSdnWQXmo7oLqHQwUirKIjRcnAe0tBaSUTJ3f32nxhk/9eE56cL3RgQiPF99tN7FxP/vPDQ=="
 }

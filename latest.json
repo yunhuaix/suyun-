@@ -33,8 +33,7 @@
         "1.5.5",
         "1.5.6",
         "1.5.7",
-        "1.5.8",
-        "1.5.9"
+        "1.5.8"
       ],
       "size": 1092647,
       "sha256": "8a8a0945f8b6d4c562787bfd84a884ea967e029453e0cd7fc8a45e30555c51f2"
@@ -47,5 +46,5 @@
   },
   "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.10",
   "key_id": "suyun-2026-12",
-  "signature": "4frU1wN4vLxzFR4J1NgEDLcYk8G4o4crXwtPjkgApAKMutEsdSrhBr4dRx9GBXl6eLDGNz8ag5gJRGMPZ2gOBg=="
+  "signature": "Z9QSq95qADmi9PWzRPfvbDNEvorITyKSgdtb2wm4LUKiSKrKW84i44Ar2tXcQ4X9/G+fTVXmuk85BRlwf4n5Dg=="
 }

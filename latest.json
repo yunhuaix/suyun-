@@ -39,12 +39,12 @@
       "sha256": "951264e12dc612199932ed85db623bdd9fd6bb0d7f46f47a002098f29c17a069"
     },
     "source": {
-      "size": 788795,
-      "sha256": "a54cefa098896362d077fe519f971aa7cae91835febe7fe3844ea431caeff3df",
+      "size": 788792,
+      "sha256": "6e14e9fb5cd89eb2315766a2e588de7eb6beea7997b3bdacadf1a0835619f4da",
       "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.10/Suyun-v1.5.10-source.zip"
     }
   },
   "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.10",
   "key_id": "suyun-2026-12",
-  "signature": "JJqvgFaxvE8OeWfbHx2KHvWT9mjrfgftHCwTN165GZvEHbbjvTYGcFS0kwozXDAUpx8TxiT4GKIMUKISdWpdCQ=="
+  "signature": "J/TgqzMdAlDPwQYD3g6qQrCO6adsDRYi4bBoyBo18jJDVVlOaPG2TH69DxiFqc/MAYCNs61MIBIbBM08ok0bAw=="
 }

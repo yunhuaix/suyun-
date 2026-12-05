@@ -1,41 +1,35 @@
 {
-  "version": "1.6.13",
+  "version": "1.6.14",
   "published_at": "2026-12-06",
-  "notes": "速云 1.6.13：新增 ghm.078465.xyz、github-proxy.lixxing.top 两个 GitHub 前缀代理；镜像吞吐探测从 128KB 提升到 512KB，减少“首字节很快、实际限速”的误判。",
+  "notes": "速云 1.6.14：移除会缓存旧版本的 jsDelivr 清单源；分段下载只保留支持稳定 Range 的镜像，lixxing、gh-proxy.com、ghproxy.net 仅保留作清单/单连接后备。",
   "files": {
     "win64": {
-      "url": "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
+      "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
       "urls": [
-        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://github-proxy.lixxing.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-win64.zip"
+        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
+        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
+        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-win64.zip"
       ],
-      "size": 240071237,
-      "sha256": "221974915f8f15d94bec9e033974fbdd6179ab6b91126717fff494fc00a5a107"
+      "size": 241139359,
+      "sha256": "b239786ff4af65bb9a231d27d698f0d052269176009b4a3ff81aaebbd9f2c8c0"
     },
     "patch": {
-      "url": "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
+      "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
       "urls": [
-        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://github-proxy.lixxing.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://gh-proxy.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.13/Suyun-v1.6.13-patch.zip"
+        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
+        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
+        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.14/Suyun-v1.6.14-patch.zip"
       ],
-      "size": 293546,
-      "sha256": "765c48b74122ee48f63cd4fe332eed204f392a00a92d328082d1f173b73a666d",
+      "size": 304239,
+      "sha256": "006082f34e5976c3be2f073fd361c17eddb046baf77edf473e97f890eeb36d9b",
       "from": [
         "1.6.1",
         "1.6.2",
@@ -48,11 +42,12 @@
         "1.6.9",
         "1.6.10",
         "1.6.11",
-        "1.6.12"
+        "1.6.12",
+        "1.6.13"
       ]
     }
   },
-  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.6.13",
+  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.6.14",
   "key_id": "suyun-2026-12",
-  "signature": "neyxkb9vGA52ssoNYMrHj1L5U3I+Bej+l1Y8AB8ER2NwmC8E/c3cHyVG3qbmNmMaBJN0NQLVpYp8ukmjbP/bAQ=="
+  "signature": "/B9UINpo7pUO56gs68VEHUVsxB4hdI9fcooqfuEZ+Hm3XexwGBX3tc9djEoY7V9yNC0ubYQ7SUcAFRT6f7oMAw=="
 }

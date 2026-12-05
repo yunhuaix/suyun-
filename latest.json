@@ -1,41 +1,44 @@
 {
-  "version": "1.5.8",
+  "version": "1.5.9",
   "published_at": "2026-12-05",
-  "notes": "速云 1.5.8：修复网页加速首次开启时连续弹两次网络权限。端口探测改为只检查 127.0.0.1，不再弹速云本体；网页加速组件启动前自动添加仅限专用/域网络的入站规则，并显式拦截公用网络，家庭/公司网络不再弹 Watt Toolkit，公用网络也不会暴露 80/443。连接、订阅、日志导出和安装器行为不变。",
+  "notes": "速云 1.5.9：更新下载更稳。检查更新改为多个国内镜像并发读取，先拿到有效清单就返回；完整包拆成更多分段并在镜像间轮换，某个镜像后段断流时只重试对应分段。修复部分镜像不识别断点续传时“快下完却 SHA-256 失败”的问题；下载完成但改名失败会保留完整文件，下次直接校验提升，不再重下。下载前同时检查下载盘和安装盘空间。",
   "files": {
     "win64": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
+      "url": "https://gh-proxy.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-win64.zip",
       "urls": [
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-win64.zip"
+        "https://gh-proxy.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-win64.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-win64.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-win64.zip"
       ],
-      "size": 240005644,
-      "sha256": "4571e8c7519452b1ff3f3d8d9d4e566f2807045a146884b04319f8c9da7c84ce"
+      "size": 241076670,
+      "sha256": "dff5de872c0c02e0f0f0816702616044fcbd29e8ee63e3243fe6871efb767933"
     },
     "patch": {
-      "url": "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
+      "url": "https://gh-proxy.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-patch.zip",
       "urls": [
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip",
-        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-patch.zip"
+        "https://gh-proxy.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-patch.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-patch.zip",
+        "https://ghproxy.net/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-patch.zip"
       ],
       "from": [
         "1.5.4",
         "1.5.5",
         "1.5.6",
-        "1.5.7"
+        "1.5.7",
+        "1.5.8"
       ],
-      "size": 1084646,
-      "sha256": "a65b692c31008d1f213bcffd2f23d041bd147c73a180e0164c7dc2c689042bf8"
+      "size": 1091125,
+      "sha256": "bb59a31e0f1a467e0dee6a32ca92a701684bb53cf1bbf64021a53578bb0c43f3"
     },
     "source": {
-      "size": 776575,
-      "sha256": "56bbf3f592bef652944e73974b87d7da30ccebb7567c9ddb7513024ff3e86aad",
-      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.8/Suyun-v1.5.8-source.zip"
+      "size": 787046,
+      "sha256": "53093ff0cfddfad2327366d5567fbb1f0d9ea6d6083f86e1e222f097ac7f9b8a",
+      "url": "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.5.9/Suyun-v1.5.9-source.zip"
     }
   },
-  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.8",
+  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.9",
   "key_id": "suyun-2026-12",
-  "signature": "gkxbv+2E0yH05zPH+jmhFY2txZ7HC4kwsgNhSMVox5sfhntuopmsdVfDBmPTDJl6VLQUylhWKyDV13RZBAg2DQ=="
+  "signature": "9J8lDn7f2PqxiKdILANEpLGPzj6bgHKB7cuCI29OODtO8QDJ+WNoNgs06EWLG6knb8EYyiF3y5QR8M5WNsX+Bw=="
 }

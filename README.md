@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icon.png" width="96" alt="速云"></p>
 
-# 速云 · 双品牌（1.5.11）
+# 速云 · 双品牌（1.6.11）
 
 基于云速 1.3.0（作者 yunhuai，MIT 许可）改造的 Windows x64 桌面客户端。软件名为 **速云**，同一个 App 内提供两个互相独立的品牌空间：
 
@@ -325,6 +325,12 @@ npx electron@45.6.0 . --demo --demo-brand=maomao --demo-screen=login
 - TUN 模式可能与其他 VPN / 加速器冲突；两个品牌不要同时开 TUN。
 - 云品牌账号登录依赖 `maomao.cloud` 的公开 V2Board 接口；接口变更、账号风控或额外验证时，请改用订阅链接导入。客户端不提供节点。
 - 已内置 `latest.json` 检查/下载/覆盖更新，但程序与安装包没有代码签名；速面板接口变化时需要更新代码。
+
+## 许可证
+
+本项目采用 MIT 许可，许可证全文见根目录 `LICENSE`。
+
+随附的 mihomo 二进制按 GPL-3.0 分发，许可证全文见 `licenses/GPL-3.0.txt`；对应源码和源码提供方式见 `第三方许可.txt`。
 
 ## 第三方
 

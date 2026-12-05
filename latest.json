@@ -38,11 +38,11 @@
         "1.5.10",
         "1.5.11"
       ],
-      "size": 114093,
-      "sha256": "154817318bfae53290f5217fc83c153b458edb6084fd93f4131f1179b7efd0ff"
+      "size": 211753,
+      "sha256": "ec0456deddce453bea9c9d736db7e1b91d3325a1c3c26dbf57bd727db9c030c1"
     }
   },
   "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.5.12",
   "key_id": "suyun-2026-12",
-  "signature": "mjwR/elb4WCOmsAWecpfnn08noIVhPHuZ3yxgnyirTjtlVy31UEBoRKIFrFJf522mNaBMKF9Y11hDHU36BwUDA=="
+  "signature": "U8afC/aNSwYosBEiiE7nTS7FWNZKopsV8RFWO3if9xCQl9TKf/S7EHYr+ohTT2+CthKRBXjFLwl+fS/tmsX4Aw=="
 }

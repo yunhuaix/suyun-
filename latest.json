@@ -15,7 +15,7 @@
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.16/Suyun-v1.6.16-win64.zip"
       ],
       "size": 240964101,
-      "sha256": "dc6b20c07b9906b94572a042ac161e4f9cf093b4c6b357341813511e0f2e54dc"
+      "sha256": "8dee086622643dc6f7d680657da7d7687c414788e72b107bf1f66b10252ba0eb"
     },
     "patch": {
       "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.16/Suyun-v1.6.16-patch.zip",
@@ -29,7 +29,7 @@
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.16/Suyun-v1.6.16-patch.zip"
       ],
       "size": 102759,
-      "sha256": "9f74175bc76732f282404187d24838f7c297fab4f65e80112abc19dafcba94bd",
+      "sha256": "f2dc57459b82c3295d428dc6745c740b60417c4cca8af21d14e78f286d770927",
       "from": [
         "1.6.1",
         "1.6.2",
@@ -51,5 +51,5 @@
   },
   "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.6.16",
   "key_id": "suyun-2026-12",
-  "signature": "FsGz/dK0ctharXQoSaIeobRGuS+/N7IEDfUVC1fKnBBWtYHrANGpHPJD0bFxQ6EiFJWkmn0s1lWwpNbypu0rDg=="
+  "signature": "YQSvw5K3iMQkm1tPuv+ADYyAiwg7+EOrkhbxw5HPEEg98gfOpq0w+VmcHRYUYjBQXZjfTEGdgBTk73uVdifiAA=="
 }

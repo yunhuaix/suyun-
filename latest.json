@@ -1,42 +1,43 @@
 {
-  "version": "1.6.20",
+  "version": "1.6.21",
   "published_at": "2026-12-06",
-  "notes": "速云 1.6.20：修复 Windows 上 TUN 被误判为“仅支持 Windows”的问题；非 Windows 系统禁用连接和 TUN。",
+  "notes": "速云 1.6.21：修复 1.6.20 开启 TUN 后连接时报 snapshotWintunDevices is not a function 的问题。",
   "files": {
     "win64": {
-      "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
+      "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
       "urls": [
-        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
-        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
-        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
-        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-win64.zip"
+        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
+        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
+        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-win64.zip"
       ],
-      "size": 240077968,
-      "sha256": "fc68dae9df6925f0bc739402bcd73d3fcda6e349bfca8010a0335e2d7b0a8aa8"
+      "size": 241160001,
+      "sha256": "a12679d6cbf92fbc567ab8136220b48ba4c3c2466fd710453cf221fad97cf7d8"
     },
     "patch": {
-      "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
+      "url": "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
       "urls": [
-        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
-        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
-        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
-        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
-        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
-        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
-        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip"
+        "https://ghm.078465.xyz/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
+        "https://githubproxy.cc/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
+        "https://proxy.baguoyuyan.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
+        "https://api.gitproxy.dev/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
+        "https://ghproxy.imciel.com/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
+        "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip",
+        "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.21/Suyun-v1.6.21-patch.zip"
       ],
-      "size": 119296,
-      "sha256": "6665c0f25571fb99fdb2d9a0dafe9807099a8ca6c5e0f9a101593b40781f5024",
+      "size": 42072,
+      "sha256": "1838416e043fe389b7e9979cc841a7bcb266b0c43d2e2cb272dd5469883de2e5",
       "from": [
         "1.6.18",
-        "1.6.19"
+        "1.6.19",
+        "1.6.20"
       ]
     }
   },
-  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.6.20",
+  "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.6.21",
   "key_id": "suyun-2026-12",
-  "signature": "gaxJ5dwXV9wpzl5yDbLTfb6p9OPvaWLVRKnBiyW5qqjG4k/G9FIoPFTPuzmM3LN5W+HQrp/TfWTvMhqX8DoQAA=="
+  "signature": "jnjLebvblaG5XsRIqNWV6ydcUp167vGDUouvGRIkpN+YI/pfxZt3tLm/cQF6JimCdwyHfEH+0cIlYkakVmFGCg=="
 }

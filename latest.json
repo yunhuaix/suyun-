@@ -28,14 +28,15 @@
         "https://ghfast.top/https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip",
         "https://github.com/yunhuaix/suyun-/releases/download/suyun-v1.6.20/Suyun-v1.6.20-patch.zip"
       ],
-      "size": 117551,
-      "sha256": "26d35f1f04e2597753d72e2dcb86aa9c028f5d961aa9d6cadfda507725d3e6d9",
+      "size": 119296,
+      "sha256": "6665c0f25571fb99fdb2d9a0dafe9807099a8ca6c5e0f9a101593b40781f5024",
       "from": [
+        "1.6.18",
         "1.6.19"
       ]
     }
   },
   "release_url": "https://github.com/yunhuaix/suyun-/releases/tag/suyun-v1.6.20",
   "key_id": "suyun-2026-12",
-  "signature": "mk2xUpP3wDSVsb5uOVmmcSJ/D6yP/sPW/gMbvStHmyyJMehqDcW3WWMJFUMsBrTDYM1TSb00ad6UM7yVE7zuCA=="
+  "signature": "gaxJ5dwXV9wpzl5yDbLTfb6p9OPvaWLVRKnBiyW5qqjG4k/G9FIoPFTPuzmM3LN5W+HQrp/TfWTvMhqX8DoQAA=="
 }

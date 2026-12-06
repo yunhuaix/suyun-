@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-05T20:20:00+08:00",
+  "updated_at": "2026-12-06T22:27:10+08:00",
   "items": [
+    {
+      "id": "v181-tun-fix",
+      "version": "1.8.1",
+      "date": "2026-12-06",
+      "title": "TUN 启动修复与版本号统一",
+      "summary": "修复 TUN 启动时报 snapshotWintunDevices is not a function，当前版本号统一为 1.8.1。",
+      "notes": [
+        "版本号按“满 10 次进一位”规则统一为 1.8.1。",
+        "修复 1.6.20 开启 TUN 后连接时报 snapshotWintunDevices is not a function 的问题。",
+        "TUN 连接和订阅刷新后的内核重建恢复正常。"
+      ]
+    },
     {
       "id": "v1610-announcement-dot-fix",
       "version": "1.6.10",
